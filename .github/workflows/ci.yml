@@ -48,7 +48,7 @@ jobs:
           --cov-fail-under=80
       
       - name: run SAST analyses
-        run: bandit -r app/ -x 
+        run: bandit -r app/ -x tests/
       
       - name: scan python dependency
         run: pip-audit -r requirements.txt
